@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Joshua Gundersen — Software Developer</title>
+<link rel="stylesheet" href="assets/style.css">
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+
+        <nav class="site-nav">
+        <p class="name">Joshua Gundersen</p>
+
+        <ul class="nav-box">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+
+        <a href="contact.html" class="btn contact-btn">Contact</a>
+        </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="hero container">
+    <!-- Intro text -->
+    <div class="intro-box">
+      <h1>Software Engineer</h1>
+      <p>
+        Hi I'm Joshua Gundersen and I'm finishing my senior year at the University of Utah. 
+        I plan to graduate in the spring of 2026.
+      </p>
+    </div>
+    <div class="hero-image">
+      <img src="assets/images/profile.jpg" alt="Josh Gundersen — profile photo">
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Josh Gundersen — Built with HTML &amp; CSS</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
